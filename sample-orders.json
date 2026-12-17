@@ -1,0 +1,6 @@
+[
+  {"title": "Gift 1", "carrier": "Sample carrier", "tracking": "SAMPLE-0001", "state": "in transit"},
+  {"title": "Gift 2", "carrier": "Sample carrier", "tracking": "SAMPLE-0002", "state": "out for delivery"},
+  {"title": "Gift 3", "carrier": "Sample carrier", "tracking": "SAMPLE-0003", "state": "delivered"},
+  {"title": "Gift 4", "carrier": "Sample carrier", "tracking": "", "state": "ordered"}
+]
